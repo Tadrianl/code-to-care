@@ -14,7 +14,21 @@ My long-term goal is to develop Critical Care AI, an artificial intelligence-pow
 
 ## Learning Roadmap
 
-- [ ] Mimo Python Fundamentals
+- [ ] Brilliant — Thinking in Python
+  - [x] Unit 01: Variables
+  - [ ] Unit 02: Conditional Logic
+  - [ ] Unit 03: Boolean Logic
+  - [ ] Unit 04: For Loops
+  - [ ] Unit 05: Lists
+  - [ ] Unit 06: While Loops
+  - [ ] Unit 07: String Tricks
+  - [ ] Unit 08: Nesting Conditionals
+  - [ ] Unit 09: Chaining Conditionals
+  - [ ] Unit 10: Dictionaries
+  - [ ] Unit 11: Working with Data
+  - [ ] Unit 12: Advanced Looping
+  - [ ] Unit 13: Time Complexity
+  - [ ] Unit 14: Search Algorithms
 - [ ] Angela Yu's 100 Days of Code
 - [ ] Harvard CS50x
 - [ ] Harvard CS50 SQL
@@ -23,6 +37,22 @@ My long-term goal is to develop Critical Care AI, an artificial intelligence-pow
 - [ ] OpenAI API Integration
 - [ ] Harvard CS50 Artificial Intelligence
 - [ ] Cloud Computing and Deployment
+
+## Project Portfolio
+
+### Python Fundamentals
+
+- [x] [Hello World](python/day-001/hello_world.py)
+- [x] [Career Profile](python/day-001/career_profile.py)
+
+### Healthcare Programming Projects
+
+- [x] [Project 001 - Patient Fluid Balance Tracker](python/brilliant/unit-01-variables/001_fluid_balance.py)
+- [ ] Project 002 - Patient Vital Signs Classification
+
+### Flagship Project
+
+- [ ] Critical Care AI
 
 ## Portfolio Projects
 
