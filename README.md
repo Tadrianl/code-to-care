@@ -1,8 +1,14 @@
-# 100 Days of Python
+# Code to Care
+
+> From bedside to backend.
+>
+> Where clinical experience meets technology.
 
 ## About Me
 
-I am an experienced paramedic and nursing student developing skills in software engineering and applied artificial intelligence, with a particular interest in healthcare technology.
+I am an experienced paramedic with over a decade of clinical experience and a nursing student developing skills in software engineering and applied artificial intelligence.
+
+My mission is to bridge the gap between clinical practice and technology by developing innovative healthcare software.
 
 My long-term goal is to develop Critical Care AI, an artificial intelligence-powered clinical education and simulation platform for healthcare professionals.
 
